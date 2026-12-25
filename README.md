@@ -26,7 +26,6 @@ To remove it, exit the app and delete the file.
 
 ## Good to know
 
-- In release v1.0.0-alpha, **Exit** gives an error when you have not opened **Settings** since the app started. Open **Settings** once, then choose **Exit**.
 - A screen you connect while the app runs is not dimmed until you start the app again.
 - The main screen always stays on, and the hotkey cannot be changed.
 - It needs .NET Framework 4.7.2 or newer, which is part of Windows 11, and of Windows 10 since version 1803.
