@@ -1,21 +1,42 @@
+<img src=".github/images/logo.svg" alt="ScreenDimmer logo" width="96" height="96">
+
 # ScreenDimmer
 
-A C# tray application that enables DisplayFusion-like (secondary) screen dimming with only a fraction of the memory usage (~4.5 MB vs ~83 MB combined) and no (what I consider) bloat.
+A small Windows tray app for people with more than one screen. One double-click turns every screen but the main one black, and another one brings them back. The screens stay on, so your windows stay where they are.
 
-For years I have used DisplayFusion to fulfill this singular task, but it has always annoyed me that it is paid software which makes activating it mandatory and makes using it on different user profiles in Windows a pain sometimes. Also, I don't use any other feature DisplayFusion offers and most of them are just annoying to me, so I have to painstakingly disable every single feature and just enable the one I use the whole software for. Also, I have Steam installed on my desktop but not my laptop and I don't want it there either, so dimming screens when working on multiple monitors (via Remote Desktop) is no option at all for me.
+<img src=".github/images/before-after.svg" alt="Two screens that are both on, and the same two screens with the second one black" width="960">
 
 ## Setup
 
-Run the installer. Life can be so easy sometimes.
+There is no installer.
 
-To change the ScreenDimmer hotkey, right-click the new tray icon. In the settings menu the default key combination of Ctrl + NumPeriod (NumDelete) can be changed to some preset hotkeys. This limits flexibility but for these combinations I could at least guarantee they actually work. If you want, you can have the application auto-start with Windows. The settings menu also allows for excluding full-screen displaying monitors if the user so wishes.
+1. Download the zip from the [releases page](https://github.com/RMWMStevens/ScreenDimmer/releases) and unzip it.
+2. Run `ScreenDimmer.exe`. Its icon appears in the tray, next to the clock. Windows may hide it behind the arrow there.
+
+The app is not signed, so Windows may show a warning the first time.
+
+To start it with Windows, press Win + R, type `shell:startup` and press Enter. Then put `ScreenDimmer.exe` in the folder that opens.
+
+To remove it, exit the app and delete the file.
 
 ## Usage
 
-When the app is running, you can click on the tray icon to dim your secondary screens. If activiting it by mouse isn't your thing, you can also use the hotkey to toggle dimming. It's that simple! 
+- **Dim or undim:** double-click the tray icon, or press Ctrl and the decimal point of the number pad, with Num Lock on.
+- **Exit:** right-click the tray icon and choose **Exit**.
 
----
+## Good to know
 
-### Disclaimer
+- In release v1.0.0-alpha, **Exit** gives an error when you have not opened **Settings** since the app started. Open **Settings** once, then choose **Exit**.
+- A screen you connect while the app runs is not dimmed until you start the app again.
+- The main screen always stays on, and the hotkey cannot be changed.
+- It needs .NET Framework 4.7.2 or newer, which is part of Windows 11, and of Windows 10 since version 1803.
 
-This tool was only tested on Windows 10 x64. I do not take any responsiblity in case it doesn't work as expected and I do not intend to support other platforms as this is only meant for personal use for me specifically, and I do most of my work on Windows still (God help me). I'm open to ideas though, so don't be afraid to give suggestions via pull requests.
+## Why I made it
+
+For years I used DisplayFusion for only this. It can do much more, and I had to switch all of that off, on every PC and for every Windows user. So I wrote an app that does this one thing. It uses about 3 MB of memory while it waits (measured on Windows 11 in December 2026).
+
+I made it for my own use, but ideas are welcome as a pull request.
+
+## Build it yourself
+
+Open `ScreenDimmer.sln` in Visual Studio with the .NET desktop development workload, and build it. `dotnet build` does not work for this project.
