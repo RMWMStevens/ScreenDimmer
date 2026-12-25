@@ -4,7 +4,7 @@ Source: the cleanup and the modernization of ScreenDimmer. Only the owner's deci
 
 ## 1. How much may this update change?
 
-**Decision:** as little as possible, while the project looks slightly better on the site and the README is true. No rewrite. Framework upgrades are allowed, but not in the first run. Technical improvements are offered to the owner, not built unasked (Roel, 2026-12-25).
+**Decision:** as little as possible, while the project looks slightly better on roelstevens.dev and the README is true. No rewrite. Framework upgrades are allowed, but not in this first update. Technical improvements are offered to the owner, not built unasked (Roel, 2026-12-25).
 
 **Alternatives:** not recorded, to fill in with the owner.
 
