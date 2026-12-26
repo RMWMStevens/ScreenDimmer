@@ -26,8 +26,8 @@ namespace ScreenDimmer.Services
 
         public void Dispose()
         {
-            settingsForm.Hide();
-            settingsForm.Dispose();
+            settingsForm?.Hide();
+            settingsForm?.Dispose();
         }
     }
 }
